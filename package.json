@@ -1,0 +1,11 @@
+{
+  "name": "thpt-math",
+  "version": "1.0.0",
+  "description": "Hệ thống tạo đề thi Toán THPT 2025",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "keywords": ["math", "thpt", "exam", "latex"],
+  "license": "MIT"
+}
